@@ -1,0 +1,101 @@
+2026-05-03T17:27:26: PM2 log: ===============================================================================
+2026-05-03T17:27:26: PM2 log: --- New PM2 Daemon started ----------------------------------------------------
+2026-05-03T17:27:26: PM2 log: Time                 : Sun May 03 2026 17:27:26 GMT+0200 (Central Africa Time)
+2026-05-03T17:27:26: PM2 log: PM2 version          : 7.0.1
+2026-05-03T17:27:26: PM2 log: Node.js version      : 25.8.2
+2026-05-03T17:27:26: PM2 log: Current arch         : arm64
+2026-05-03T17:27:26: PM2 log: PM2 home             : /data/data/com.termux/files/home/.pm2
+2026-05-03T17:27:26: PM2 log: PM2 PID file         : /data/data/com.termux/files/home/.pm2/pm2.pid
+2026-05-03T17:27:26: PM2 log: RPC socket file      : /data/data/com.termux/files/home/.pm2/rpc.sock
+2026-05-03T17:27:26: PM2 log: BUS socket file      : /data/data/com.termux/files/home/.pm2/pub.sock
+2026-05-03T17:27:26: PM2 log: Application log path : /data/data/com.termux/files/home/.pm2/logs
+2026-05-03T17:27:26: PM2 log: Worker Interval      : 30000
+2026-05-03T17:27:26: PM2 log: Process dump file    : /data/data/com.termux/files/home/.pm2/dump.pm2
+2026-05-03T17:27:26: PM2 log: Concurrent actions   : 2
+2026-05-03T17:27:26: PM2 log: SIGTERM timeout      : 1600
+2026-05-03T17:27:26: PM2 log: Runtime Binary       : /data/data/com.termux/files/usr/bin/node
+2026-05-03T17:27:26: PM2 log: ===============================================================================
+2026-05-03T17:27:26: PM2 log: App [sudan:0] starting in -fork mode-
+2026-05-03T17:27:26: PM2 log: App [sudan:0] online
+2026-05-03T17:27:27: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:28:10: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:28:50: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:29:23: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:30:03: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:30:44: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:31:28: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:32:08: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:32:20: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:32:20: PM2 log: Stopping app:sudan id:0
+2026-05-03T17:32:20: PM2 log: pid=17302 msg=failed to kill - retrying in 100ms
+2026-05-03T17:32:20: PM2 log: pid=17302 msg=failed to kill - retrying in 100ms
+2026-05-03T17:32:20: PM2 log: pid=17302 msg=failed to kill - retrying in 100ms
+2026-05-03T17:32:21: PM2 log: pid=17302 msg=failed to kill - retrying in 100ms
+2026-05-03T17:32:21: PM2 log: pid=17302 msg=failed to kill - retrying in 100ms
+2026-05-03T17:32:21: PM2 log: pid=17302 msg=failed to kill - retrying in 100ms
+2026-05-03T17:32:21: PM2 log: App [sudan:0] exited with code [0] via signal [SIGINT]
+2026-05-03T17:32:21: PM2 log: pid=17302 msg=process tree killed (1 pids)
+2026-05-03T17:32:21: PM2 log: App [sudan:0] starting in -fork mode-
+2026-05-03T17:32:21: PM2 log: App [sudan:0] online
+2026-05-03T17:32:21: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:32:44: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:33:25: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:34:06: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:34:39: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:35:19: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:35:57: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:36:38: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:37:19: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:37:59: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:38:40: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:39:21: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:39:56: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:40:36: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:41:17: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:41:58: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:42:39: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:43:27: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:44:07: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:44:47: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:45:28: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:46:09: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:46:51: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:47:22: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:47:57: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:48:37: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:49:21: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:50:01: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:50:48: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:51:30: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:52:10: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:53:20: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:54:01: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:54:41: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:55:22: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:56:02: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:56:42: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:57:23: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:58:04: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:58:45: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T17:59:25: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T18:00:06: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T18:00:51: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T18:01:32: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T18:02:33: PM2 warn: [pidusage] We couldn't find uptime from /proc/uptime, using os.uptime() value
+2026-05-03T19:25:01: PM2 log: ===============================================================================
+2026-05-03T19:25:01: PM2 log: --- New PM2 Daemon started ----------------------------------------------------
+2026-05-03T19:25:01: PM2 log: Time                 : Sun May 03 2026 19:25:01 GMT+0200 (Central Africa Time)
+2026-05-03T19:25:01: PM2 log: PM2 version          : 7.0.1
+2026-05-03T19:25:01: PM2 log: Node.js version      : 25.8.2
+2026-05-03T19:25:01: PM2 log: Current arch         : arm64
+2026-05-03T19:25:01: PM2 log: PM2 home             : /data/data/com.termux/files/home/.pm2
+2026-05-03T19:25:01: PM2 log: PM2 PID file         : /data/data/com.termux/files/home/.pm2/pm2.pid
+2026-05-03T19:25:01: PM2 log: RPC socket file      : /data/data/com.termux/files/home/.pm2/rpc.sock
+2026-05-03T19:25:01: PM2 log: BUS socket file      : /data/data/com.termux/files/home/.pm2/pub.sock
+2026-05-03T19:25:01: PM2 log: Application log path : /data/data/com.termux/files/home/.pm2/logs
+2026-05-03T19:25:01: PM2 log: Worker Interval      : 30000
+2026-05-03T19:25:01: PM2 log: Process dump file    : /data/data/com.termux/files/home/.pm2/dump.pm2
+2026-05-03T19:25:01: PM2 log: Concurrent actions   : 2
+2026-05-03T19:25:01: PM2 log: SIGTERM timeout      : 1600
+2026-05-03T19:25:01: PM2 log: Runtime Binary       : /data/data/com.termux/files/usr/bin/node
+2026-05-03T19:25:01: PM2 log: ===============================================================================
